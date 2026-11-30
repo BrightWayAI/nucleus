@@ -54,7 +54,7 @@ Each task row exposes:
 | Action | Meaning | Detail prompt | What `/end-day` does with it |
 |---|---|---|---|
 | ✓ **Done** | completed | — | Mark source node action COMPLETED; candidate "biggest thing done" |
-| 👉 **Delegate** | handed off | "to whom?" (default Erica) | Reassign in source node; if CRM connected, create task for delegatee |
+| 👉 **Delegate** | handed off | "to whom?" (default: your configured delegatee) | Reassign in source node; if CRM connected, create task for delegatee |
 | ⏭ **Skip** | not today | "how long?" (1d/3d/next week) | Defer; increment per-task skip counter (feeds repeat-ignore rule) |
 | 🚫 **Not important** | stop surfacing | confirm | Append to `surfacing-prefs` do-not-resurface; demote/close source action |
 | 📝 **Annotate** | free-text note | inline text | Route via `/process-brief` (draft reply / move date / add talking point) |

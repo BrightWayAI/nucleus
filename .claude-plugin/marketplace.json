@@ -55,7 +55,7 @@
     },
     {
       "name": "clients",
-      "version": "0.9.4",
+      "version": "0.10.0",
       "source": {
         "source": "github",
         "repo": "BrightWayAI/clients"
@@ -67,12 +67,12 @@
     },
     {
       "name": "admin",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "source": {
         "source": "github",
         "repo": "BrightWayAI/admin"
       },
-      "description": "Turn calendar events into a local, reviewable time log and generate a billing packet for your accountant from a configurable billing register, seeded from your accounting system and signed contracts.",
+      "description": "Turn calendar events into a local, reviewable time log and generate a billing packet for your accountant from one billing register (a Google Sheets workbook or local files), built from your accounting system and signed contracts and reconciled against issued invoices.",
       "author": {
         "name": "BrightWay AI"
       }
@@ -103,7 +103,7 @@
     },
     {
       "name": "briefing",
-      "version": "0.12.9",
+      "version": "0.12.10",
       "source": {
         "source": "github",
         "repo": "BrightWayAI/briefing"

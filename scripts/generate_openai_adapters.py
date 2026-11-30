@@ -114,11 +114,11 @@ does not replace rendered-page inspection.
     "admin": {
         "display": "Admin",
         "short": "Classify calendar time and prepare accountant billing packets",
-        "long": "Turn calendar events into a local, reviewable time log and generate a billing packet for your accountant from a configurable billing register, seeded from your accounting system and signed contracts.",
+        "long": "Turn calendar events into a local, reviewable time log and generate a billing packet for your accountant from one billing register (a Google Sheets workbook or local files), built from your accounting system and signed contracts and reconciled against issued invoices.",
         "category": "Business",
         "capabilities": ["Read", "Write"],
         "prompts": ["Track yesterday's billable time.", "Generate this month's billing packet.", "Seed my billing register."],
-        "degraded": "A calendar connector is optional: accept pasted events when absent. An accounting connector (for /seed-register) and Airtable (for the register backend) are also optional: fall back to local files and manual entry, marking unconfirmed fields NEEDS CONFIRMATION rather than guessing. Generate Markdown or structured packet data if document tooling is unavailable. Never send invoices or the accountant packet automatically.",
+        "degraded": "A calendar connector is optional: accept pasted events when absent. An accounting connector (for /seed-register and /invoices --reconcile) is optional: without it, work from contracts and manual entry, marking unconfirmed fields NEEDS CONFIRMATION rather than guessing. A Google Sheets register needs the Google Sheets connector: if it is unavailable, stop the register steps and say so rather than keep a second copy elsewhere. Generate Markdown or structured packet data if document tooling is unavailable. Never send invoices or the accountant packet automatically.",
     },
     "growth": {
         "display": "Growth",
